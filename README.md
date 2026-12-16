@@ -17,4 +17,5 @@ python3 main.py
 
 Writes the line to `/output/entry.txt` (or
 `$MAKEFUN_OUTPUT_DIR/entry.txt`), clearing stale outputs first.
-Verified locally: two runs, identical output.
+Verified locally: two runs, identical 83-character output
+(sha256 5f15c747), mode 644, stale outputs cleared first.

@@ -17,8 +17,10 @@ ENTRY = (
 
 
 def main() -> None:
-    assert 1 <= len(ENTRY.strip()) <= 160
-    assert "\n" not in ENTRY.strip()
+    line = ENTRY.strip()
+    assert 1 <= len(line) <= 160, len(line)
+    assert "\n" not in line
+    assert line.startswith("In 2030,")
     directory = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     directory.mkdir(parents=True, exist_ok=True)
     for child in directory.iterdir():
